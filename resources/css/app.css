@@ -2,7 +2,6 @@
 @tailwind components;
 @tailwind utilities;
 
-
 :root {
     --color-primary: #4A5568;
     --color-secondary: #718096; 
