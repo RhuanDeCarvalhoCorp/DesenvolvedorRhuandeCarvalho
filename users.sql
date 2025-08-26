@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: 127.0.0.1
--- Tempo de geração: 24/08/2025 às 03:47
+-- Tempo de geração: 26/08/2025 às 05:24
 -- Versão do servidor: 10.4.32-MariaDB
 -- Versão do PHP: 8.2.12
 
@@ -43,7 +43,7 @@ CREATE TABLE `users` (
 --
 
 INSERT INTO `users` (`id`, `name`, `email`, `email_verified_at`, `password`, `remember_token`, `created_at`, `updated_at`) VALUES
-(2, 'Rhuan de Carvalho', 'rhuandecarvalho1704@gmail.com', NULL, '$2y$12$v5tD8IX6XPKKJuLCAFKnJOr9CMbPlxyYZKuRR3EcImM1VZdCjbCby', NULL, '2025-08-24 01:14:25', '2025-08-24 03:31:45');
+(1, 'joao carvalho', 'rhuandecarvalho1704@gmail.com', NULL, '$2y$12$XH/5IE9DH3YIhLlJYVRct.vn.wcfdF1BfzWgaZBxRHDrcsMrFeEw6', NULL, '2025-08-26 05:54:34', '2025-08-26 06:06:27');
 
 --
 -- Índices para tabelas despejadas
@@ -64,7 +64,7 @@ ALTER TABLE `users`
 -- AUTO_INCREMENT de tabela `users`
 --
 ALTER TABLE `users`
-  MODIFY `id` bigint(20) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;
+  MODIFY `id` bigint(20) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=2;
 COMMIT;
 
 /*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
